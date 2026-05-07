@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisan Pour | Ritual Tuangan Sempurna</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#3c2a21",
+                    "primary": "#25160e",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#4f4540",
+                    "on-secondary-container": "#7a532a",
+                    "tertiary-fixed": "#ebe1d6",
+                    "on-tertiary-container": "#9c948a",
+                    "on-secondary-fixed": "#2c1600",
+                    "primary-fixed-dim": "#dec1b3",
+                    "tertiary-fixed-dim": "#cec5bb",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#faf9f6",
+                    "outline": "#81756f",
+                    "background": "#faf9f6",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#d3c3bd",
+                    "surface-tint": "#705a4f",
+                    "inverse-surface": "#2f312f",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#ffca98",
+                    "surface-container-high": "#e9e8e5",
+                    "secondary": "#7d562d",
+                    "inverse-primary": "#dec1b3",
+                    "on-primary-fixed-variant": "#574238",
+                    "on-primary-container": "#aa9084",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#322d26",
+                    "surface-dim": "#dbdad7",
+                    "on-primary-fixed": "#281810",
+                    "tertiary": "#1d1912",
+                    "secondary-fixed-dim": "#f0bd8b",
+                    "on-secondary-fixed-variant": "#623f18",
+                    "inverse-on-surface": "#f2f1ee",
+                    "surface-container-low": "#f4f3f1",
+                    "surface": "#faf9f6",
+                    "primary-fixed": "#fbdcce",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#1f1b14",
+                    "surface-container-highest": "#e3e2e0",
+                    "secondary-fixed": "#ffdcbd",
+                    "on-background": "#1a1c1a",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e3e2e0",
+                    "on-surface": "#1a1c1a",
+                    "on-tertiary-fixed-variant": "#4c463e",
+                    "surface-container": "#efeeeb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-page": "64px",
+                    "section-gap": "120px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-display": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-md": ["Noto Serif"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .latte-shadow {
+            box-shadow: 0 10px 40px -10px rgba(60, 42, 33, 0.1);
+        }
+        .organic-shape {
+            border-radius: 60% 40% 70% 30% / 40% 50% 60% 70%;
+        }
+html {
+  scroll-behavior: smooth;
+}
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden"> 
+<nav>
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-headline-display font-bold tracking-tight text-stone-900">COFFE LATTE ART</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-stone-900 border-b-2 border-amber-600 pb-1 font-medium font-body-md" href="#">Galeri</a>
+<a class="text-stone-700 hover:text-amber-600 transition-colors font-body-md" href="#">Biji Kopi Kami</a>
+<a class="text-stone-700 hover:text-amber-600 transition-colors font-body-md" href="#">Ritual</a>
+<a class="text-stone-700 hover:text-amber-600 transition-colors font-body-md" href="#">Tentang Kami</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-stone-700 hover:text-amber-600 transition-colors" data-icon="shopping_bag">shopping_bag</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm hover:opacity-90 active:scale-95 transition-all">Daftar Workshop</button>
+</div>
+</div>
+</nav>
+<main>
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-20" data-alt="cinematic close-up of masterfully crafted swan latte art in a dark ceramic cup with rich crema and soft morning sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmIf1h4FEEzgrOGYFf-WGf6U1QM1DhkaLIx3J6_xCIKaD-m5c2JDNzTIDCwV8BLGyCOUSLXjmTOnxni2oeHQyK5qwAuaSkz4rCmdlVzsJY65R_xccR0wOlKO69dSUT8jznGgEkLHz6aoAHlQ-g9OoUCU16oNth_kRyzgKRlcEKL7cXAH16TOO8GmWp8hRDUp-TlWWiXk0jqocwj1oWwNXFTvLqqTDzxaCUs1Hmng2VjFMpN0Hiis7FdwfTprqjR5fi0SLOljuGC78"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="max-w-2xl">
+<span class="inline-block font-label-sm text-secondary tracking-widest uppercase mb-6">Didirikan 2026</span>
+<div class="flex flex-col sm:flex-row gap-4">
+  <a href="https://wa.me/6287823081791?text=Halo%20Artisan%20Pour,%20saya%20ingin%20memesan%20menu.%20Boleh%20minta%20list%20menu%20lengkapnya?" 
+     target="_blank" 
+     class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-sm hover:shadow-xl transition-all text-center">
+     Pesan Sekarang
+  </a>
+  <button class="border border-primary text-primary px-10 py-4 rounded-full font-label-sm hover:bg-primary/5 transition-all">Kisah Kami</button>
+</div>
+<p class="font-body-lg text-on-surface-variant mb-10 leading-relaxed max-w-lg">
+                        Lebih dari sekadar kafein, ada momen ketenangan. Temukan ritual meditatif dari espresso buatan tangan kami, di mana setiap cangkir adalah kanvas bagi keindahan yang fana.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+</div>
+</div>
+<div class="hidden lg:block relative">
+<div class="organic-shape w-[500px] h-[500px] bg-secondary-container/30 absolute -top-10 -right-10 blur-3xl"></div>
+<img alt="" class="relative z-10 w-full h-[600px] object-cover organic-shape latte-shadow" data-alt="overhead view of a perfect swan latte art on a marble table with a linen napkin and small silver spoon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE7r530jnn5YNeZ9KHGVGB_BntRTxUicIVAGqnAq8_ygxWsDl5S4SCAFnEIjDFLqVGPfTSihnZPMgB1n1nnB9RA5Te5wLRv2W8gsmthWoT3zQ788u8PGQeXkoBssyJuNDRqRu--PKyUyzsKXw6RoueHUeedZJsH3obh2wI8UPlo50k54105NN_YmQnvSrxKQT19MLuvc3yKT4evCHIKHu2WeMdF2b0rdPW-UTWqw7X9zA3AUYOcQPdZo-cSt-NhfIZv_phgL8xhyQ"/>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4">
+<span class="font-label-sm text-secondary uppercase tracking-[0.2em]">Gulir</span>
+<div class="w-[1px] h-12 bg-secondary/30 relative">
+<div class="absolute top-0 left-0 w-full h-1/2 bg-secondary"></div>
+</div>
+</div>
+</section>
+<section class="py-[120px] px-8 max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Dibuat dengan Presisi</h2>
+<div class="w-20 h-1 bg-secondary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="group">
+<div class="mb-8 overflow-hidden rounded-xl bg-surface-container-high aspect-[4/5] latte-shadow">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="close-up of a rosetta latte art with fine symmetrical layers of steamed milk on dark espresso" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRTd6GBlUlan2oAnBnBXdnM6R1EVOtw46CsvC71L3avUoP0A5igzi0inzUC09OYuAcckOyW8U2uZSYM2haGBG4LRIr-L5yprx70Tu1AhBgJV1Op-AjVoOVhr_LsjHMrPeAilmq51O4wJbmiQOr6TSknVChrSm8y4V6b-xwg7FXqUyWJwF0Pzod9e9_NeBniGKZyGfX8pvnOoNBaTU9uQFQt1ReYGSMz9xPzynzu2ZHhJ7QBsGrl7EXZ8mYPoMz2CmMHbRfyoXEKsk"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Rosetta</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Tanda dari seorang ahli. Pola simetris seperti pakis yang membutuhkan tangan yang stabil dan aerasi yang sempurna.
+                    </p>
+</div>
+<div class="group mt-12 md:mt-24">
+<div class="mb-8 overflow-hidden rounded-xl bg-surface-container-high aspect-[4/5] latte-shadow">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="a simple and elegant heart shaped latte art in a white ceramic mug with rich golden crema" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChJHUWACeL8YbRF18EDmkcoMMfaW3NWOi9FHlKY7CGdDu8iKMzpsrFrJbu95vxTv-MLKJqeuce1HC2_6jovegOr1IYVOF3WFJzENBFP7pUgRRM9nsjMvMmHR1wMCxJPTcWG9uSomwZCsaXiIbxHBMoTS84her75QOB1C52-a1yQdMq4m20P1wb1qqp4FZRcwcIyNWyv-18Txyueo2Nix3pABAE_cnNUzfhC_p9Vjdamx6qW8WeA0W5PtblSvGXbVniDj_1QGAhbIM"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Heart</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Ekspresi kehangatan yang paling murni. Bentuk dasar yang berani dan merayakan tekstur kental dari mikro-foam kami.
+                    </p>
+</div>
+<div class="group">
+<div class="mb-8 overflow-hidden rounded-xl bg-surface-container-high aspect-[4/5] latte-shadow">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="a tiered tulip latte art with multiple distinct layers of milk foam in a sage green mug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWRj8CInAZ8JZwcb5UurvtNk0-cXRIYc3_IKdlON0BJnkyNZzuSCmWBCJzNzkomAHL1aMwVBtxBxBhL3HSxuC8_jeotikywEzGKOlEig_ujTjTfUsrBeEeXisZel2SjIBeJneXLZj9SHvW6lb_RD9JEYLzSJZR8KzKrl0vcPl7InwZcLIYjFE2LiRVcVl5N-iW1St12uwTmsyRMJ8pxsDB9IfS-K0n_yrDabPo_c5MOzajI-KYZ5KgkcyfF2nu0dTYy7Kmw4-dk3A"/>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Tulip</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Lapisan kompleks dari hati yang bertumpuk. Setiap tingkatan mewakili presisi suhu dan kontrol aliran.
+                    </p>
+</div>
+</div>
+</section>
+<section class="bg-primary text-on-primary py-[120px] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10">
+<img alt="" class="w-full h-full object-cover" data-alt="aesthetic overhead shot of roasted coffee beans and burlap texture in warm earthy tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFCzvQGWkB63GYvsO3Dhv7qPZ0zsoc4Laa41d7RQ34nBff7NXiWgEE-m7Qg_r6LJbWZ1bvycG4_4R6bvvvDm6eIoH1F5Yl8LXFcyrius1cfRZtvuf-gdcr_YI-XG9k_x2shTBVYm3W87ZzaqxnNzKm7mG4sdWAalH7b5EQkoERRpRGXUaLGSD21REnB9lu9hB3XDyyz19IshmAYXJ53Gdc5Dx1xeRkQUb2z2_8rcZ3DvjBx0Slg1KGOMblcxsD8A3pPllr_55OZpk"/>
+</div>
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-8">Akar Tradisional</h2>
+<p class="font-body-lg text-on-primary-container mb-8 leading-relaxed">
+                        Perjalanan kami dimulai dengan biji kopi single-origin yang bersumber secara etis dari dataran tinggi Ethiopia dan Kolombia. Kami memanggang dalam batch kecil untuk menjaga catatan rasa floral dan nutty yang halus yang membentuk fondasi seni kami.
+                    </p>
+<p class="font-body-lg text-on-primary-container mb-12 leading-relaxed">
+                        Kelembutan tuangan kami berasal dari susu organik hewani, dikukus dengan suhu tepat 65°C untuk mengeluarkan kemanisan alami tanpa perlu tambahan gula.
+                    </p>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-4 rounded-full font-label-sm hover:bg-secondary-fixed-dim transition-all">Pelajari Lebih Lanjut</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<img alt="" class="w-full aspect-square object-cover rounded-2xl" data-alt="close-up of fresh green coffee beans being sorted by hand in a rustic wooden basket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1is9f_dx1JhngcxFkC01LHkPaAdB3LUZ_WietZZMeurRAvU7WWe2x8Z3rHNqJfqYHakQtxIRyHQaSFNDACJZKRPnKYYD2xv_5vYzRMrfxUM5SHsQvHakkRPEJXdGI_LUZ1lwMUEi8INaiOLgigo0t8ji2INVQ8LB8vbqoAo_T4eOItP9CaG2KtvVFz3tNOBmVapMddLtAIxOfGwJ0H3We3DYrRwJHDTaHWboqQHoG3kZ-Mfrjq53M1d9PGcylG711Es3VAGxJzgA"/>
+<img alt="" class="w-full aspect-square object-cover rounded-2xl mt-8" data-alt="barista meticulously weighing dark roasted coffee beans on a digital scale in a modern cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGBO8QI7F_NxxN7dijQ0LTZoWZTpKT-7uqNzeDYYs-HKVSsEUtLcBwfhvJxHlwRQ-VAbNfLObFC8qsyRS-2t9_s8DfQETqXixIsOO7V6z6Xc_GaKPumDH3uIAg1B6ltjrAm5S2WZHCJk4mznsqxJqv_1IHfv6Z9GSUBetMuu9rheu_0AAO77vP7BIsdJy1Qpx0bA9u2zSQtUWvO72GwK-p2rCgaly3g2feZIQokj40CAz3PUbGECwD_HDPIDgLgnAOkEmkEMifrRY"/>
+</div>
+</div>
+</section>
+<section class="py-[120px] bg-tertiary-fixed/30 px-8">
+<div class="max-w-4xl mx-auto text-center">
+<span class="material-symbols-outlined text-secondary text-5xl mb-8" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline-md text-headline-md text-primary mb-10 italic leading-snug">
+                    "Artisan Pour telah mengubah rutinitas pagi saya menjadi upacara yang sakral. Perhatian terhadap detail dalam seni latte mereka hanya ditandingi oleh kedalaman rasa di setiap sesapan."
+                </p>
+<div class="flex items-center justify-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container"></div>
+<div class="text-left">
+<p class="font-label-sm text-primary">Eleanor Vance</p>
+<p class="font-body-md text-on-surface-variant">Direktur Kreatif</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-[120px] px-8">
+<div class="max-w-5xl mx-auto bg-primary-container rounded-[2rem] p-12 md:p-24 text-center relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/pinstriped-suit.png')] opacity-20"></div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-8">Siap untuk mahakarya harian Anda?</h2>
+<p class="font-body-lg text-on-primary-container mb-12 max-w-xl mx-auto">
+                        Bergabunglah dengan kami di salah satu dari tiga lokasi kami untuk pengalaman sensorik yang bertahan lama setelah tetesan terakhir.
+                    </p>
+<button class="bg-on-primary text-primary px-12 py-5 rounded-full font-label-sm hover:bg-secondary-fixed transition-all shadow-2xl">Temukan Kafe</button>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-8 right-8 z-50">
+  <a href="#" class="bg-secondary text-on-secondary w-16 h-16 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all group relative">
+    <span class="material-symbols-outlined text-3xl">chat</span>
+    <span class="absolute right-full mr-4 bg-primary text-on-primary px-4 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+      Tanya Barista Kami
+    </span>
+  </a>
+</div>
+<section class="py-[80px] px-8 bg-surface-container-low border-t border-outline-variant/30">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+    <div class="max-w-md">
+      <h3 class="font-headline-md text-primary mb-2">Ingin Menyeduh Seperti Pro?</h3>
+      <p class="font-body-md text-on-surface-variant">Dapatkan panduan teknik latte art dan promo biji kopi musiman langsung di email Anda.</p>
+    </div>
+    <form class="flex w-full md:w-auto gap-2">
+      <input type="email" placeholder="Alamat email Anda" class="rounded-full border-outline-variant bg-surface px-6 py-3 focus:ring-secondary focus:border-secondary w-full md:w-80">
+      <button type="submit" class="bg-secondary text-on-secondary px-8 py-3 rounded-full font-label-sm hover:opacity-90 transition-all">Langganan</button>
+    </form>
+  </div>
+</section>
+<div class="flex flex-col gap-4">
+    <span class="font-label-sm text-primary uppercase">Hubungi Kami</span>
+    <a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md flex items-center gap-2" href="tel:+6287823081791">
+        <span class="material-symbols-outlined text-sm">call</span>
+        0878-2308-1791
+    </a>
+    <a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md flex items-center gap-2" href="https://wa.me/6287823081791">
+        <span class="material-symbols-outlined text-sm">chat</span>
+        WhatsApp Business
+    </a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-start max-w-7xl mx-auto gap-12">
+<div class="max-w-xs">
+<div class="text-xl font-headline-display font-semibold text-stone-900 mb-4">Artisan Pour</div>
+<p class="text-stone-600 font-body-md leading-relaxed mb-6">
+                    Berdedikasi pada kerajinan kopi yang luar biasa dan keindahan seni latte yang fana.
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-16 gap-y-8">
+<div class="flex flex-col gap-4">
+<span class="font-label-sm text-primary uppercase">Jelajahi</span>
+<a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md" href="#">Panduan Menyeduh</a>
+<a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md" href="#">Grosir</a>
+<a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md" href="#">Karir</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-sm text-primary uppercase">Hukum</span>
+<a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md" href="#">Privasi</a>
+<a class="text-stone-600 hover:text-amber-600 transition-colors font-body-md" href="#">Ketentuan</a>
+</div>
+</div>
+<div class="flex flex-col items-end gap-6">
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-stone-300 flex items-center justify-center text-stone-600 hover:border-amber-600 hover:text-amber-600 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-stone-300 flex items-center justify-center text-stone-600 hover:border-amber-600 hover:text-amber-600 transition-all" href="#">
+<span class="material-symbols-outlined text-sm">camera</span>
+</a>
+</div>
+<p class="text-stone-500 font-body-md text-right">© 2024 Artisan Pour. Ritual tuangan sempurna.</p>
+<div class="fixed bottom-8 right-8 z-50">
+  <a href="https://wa.me/6287823081791" target="_blank" class="bg-[#25D366] text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all group relative">
+    <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+    <span class="absolute right-full mr-4 bg-primary text-on-primary px-4 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl">
+      Reservasi via WhatsApp
+    </span>
+  </a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+// Scroll ke bagian tertentu
+document.querySelectorAll("a[href='#']").forEach(link => {
+  link.addEventListener("click", function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
+
+// Tombol "Kisah Kami"
+document.querySelectorAll("button").forEach(btn => {
+  if (btn.innerText.includes("Kisah Kami")) {
+    btn.addEventListener("click", () => {
+      alert("Artisan Pour adalah kafe yang berfokus pada seni latte dan pengalaman kopi premium.");
+    });
+  }
+});
+
+// Tombol Galeri
+document.querySelectorAll("button").forEach(btn => {
+  if (btn.innerText.includes("Galeri")) {
+    btn.addEventListener("click", () => {
+      alert("Membuka galeri kopi...");
+    });
+  }
+});
+
+// Form subscribe
+document.querySelector("form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const email = this.querySelector("input").value;
+
+  if (email === "") {
+    alert("Masukkan email terlebih dahulu!");
+  } else {
+    alert("Terima kasih sudah berlangganan, " + email);
+    this.reset();
+  }
+});
+
+// Chat barista
+const chatBtn = document.querySelector("[data-icon='chat']");
+if (chatBtn) {
+  chatBtn.addEventListener("click", () => {
+    alert("Menghubungkan ke barista...");
+  });
+}
+
+// Tombol workshop
+document.querySelectorAll("button").forEach(btn => {
+  if (btn.innerText.includes("Workshop")) {
+    btn.addEventListener("click", () => {
+      alert("Menuju halaman pendaftaran workshop...");
+    });
+  }
+});
+</script>
+</body>
+</html>
